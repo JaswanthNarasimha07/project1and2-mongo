@@ -1,0 +1,29 @@
+1. Find the richest person
+
+
+{ "net_worth_usd": { "$gte": 200000000000 } }
+
+
+
+2. Find people from the United States
+
+
+{ "country": "United States" }
+
+
+3. Find billionaires older than 70
+
+
+{ "age": { "$gt": 70 } }
+
+
+4. Find people with more than 20% ownership in their primary company
+
+
+{ "shares_percent_in_primary": { "$gt": 20 } }
+
+
+5. Find people working in the "Technology" industry
+
+
+{ "industry": "Technology" }
